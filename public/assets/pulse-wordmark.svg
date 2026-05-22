@@ -1,0 +1,12 @@
+<svg viewBox="0 0 156 40" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="pulse-wordmark-title">
+  <title id="pulse-wordmark-title">Pulse</title>
+  <text x="0" y="29" fill="#0A0A0A" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="900">PULSE</text>
+  <circle cx="123" cy="19" r="5" fill="url(#pulse-sunset)" />
+  <defs>
+    <linearGradient id="pulse-sunset" x1="118" y1="14" x2="128" y2="24" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF7F50" />
+      <stop offset="0.5" stop-color="#FF00FF" />
+      <stop offset="1" stop-color="#8422DC" />
+    </linearGradient>
+  </defs>
+</svg>
